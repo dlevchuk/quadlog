@@ -21,16 +21,16 @@
     "ios:open": "cap open ios"
   },
   "dependencies": {
-    "@capacitor/android": "^9.1.1",
+    "@capacitor/android": "^9.2.0",
     "@capacitor/app": "^9.0.2",
     "@capacitor/core": "^9.1.1",
     "@capacitor/geolocation": "^9.0.0",
-    "@capacitor/ios": "9.1.1",
+    "@capacitor/ios": "9.2.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "^9.1.1",
+    "@capacitor/cli": "^9.2.0",
     "@playwright/test": "^1.65.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
